@@ -1,3 +1,11 @@
+# User Management
+
+|Type|Endpoint|Function|
+|----|--------|--------|
+|POST|/user/register|Check payload, ensure user isn't already registered. If successful return a token for session authentication.|
+|GET|/user/authenticate|Checks payload to determine if user details are correct, if so return a token for session authentication.|
+
+
 # Events
 
 |Type|Endpoint|Function|
