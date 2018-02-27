@@ -3,9 +3,7 @@
 |Type|Endpoint|Function|
 |----|--------|--------|
 |POST|/api/user/register|Check payload, ensure user isn't already registered. If successful return a token for session authentication.|
-|GET|/api/user/authenticate|Checks payload to determine if user details are correct, if so return a token for session authentication.|
-|GET|/api/user/this|Check payload for auth token, give back object containing all information about user associated with token.|
-
+|GET|/api/user/authenticate|Checks payload to determine if user details are correct, if so return a token for session authentication and object with users info.|
 
 # Events
 
