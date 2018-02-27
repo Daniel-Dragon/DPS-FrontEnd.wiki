@@ -10,6 +10,6 @@
 
 |Type|Endpoint|Function|
 |----|--------|--------|
-|GET|/api/events|Returns all events as an array of objects with Event Name, Event Location, When, Duration, and Description|
+|GET|/api/events|Returns all events as an array of Event objects|
 |GET|/api/events/{id}|Returns all information for an even with volunteers obfuscated, if admin the usernames will be shown.|
 |PUT|/api/events/new|If successfully created event, return the event.|
