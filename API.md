@@ -16,8 +16,8 @@
 # Object Shapes
 
 ## Event
-|Type|Code|
+|Type|Description (name:type)|
 |----|----|
-|Event|export interface Event { id: Number; name: String; startTime: Date; endTime: Date; description: String; volunteerGroups: VolunteerGroup[];}|
-|Volunteer Group |export interface VolunteerGroup { title: String; startTime: Date; endTime: Date; volunteers?: Volunteer[];}|
-|Volunteer|export interface Volunteer { name: String; email: String; startTime: Date; endTime: Date;}|
+|Event|id: Number , name: String  , startTime: Date  , endTime: Date  , description: String  , volunteerGroups: VolunteerGroup[];|
+|Volunteer Group |title: String  , startTime: Date  , endTime: Date  , volunteers?: Volunteer[]|
+|Volunteer|name: String  , email: String  , startTime: Date  , endTime: Date|
