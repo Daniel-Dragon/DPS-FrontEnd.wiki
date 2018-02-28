@@ -16,6 +16,9 @@
 # Object Shapes
 
 ## Event
+|Type|Code|
+|----|----|
+|Event|
 export interface Event {
     id: Number;
     name: String;
@@ -23,18 +26,18 @@ export interface Event {
     endTime: Date;
     description: String;
     volunteerGroups: VolunteerGroup[];
-}
-
+}|
+|Volunteer Group |
 export interface VolunteerGroup {
     title: String;
     startTime: Date;
     endTime: Date;
     volunteers?: Volunteer[];
-}
-
+}|
+|Volunteer|
 export interface Volunteer {
     name: String;
     email: String;
     startTime: Date;
     endTime: Date;
-}
+}|
