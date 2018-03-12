@@ -24,6 +24,6 @@
 |Event|id: Number , name: String  , startTime: Date  , endTime: Date  , description: String  , jobs: jobs[];|
 |Volunteer Group |title: String  , startTime: Date  , endTime: Date  , volunteers?: Volunteer[]|
 |Volunteer|name: String  , email: String  , startTime: Date  , endTime: Date|
-|Permissions|Boolean: admin, employee, volunteer, developer|
-|Register Form|String: Email, Name, password Number: phone # | 
-|User|number:id String: name, email, phone #|
+|Permissions| admin:Boolean, employee:Boolean, volunteer:Boolean, developer:Boolean|
+|Register Form|Email:String, Name:String, password:String, phone #:Number | 
+|User|id:Number, name:String, email:String, phonenumber:String|
