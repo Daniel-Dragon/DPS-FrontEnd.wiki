@@ -1,4 +1,6 @@
-# User Management
+#Endpoints
+
+## User Management
 
 |Type|Endpoint|Function|
 |----|--------|--------|
@@ -8,7 +10,7 @@
 |PUT|/api/events/{eventId}/{jobId}| passing in UserId|
 |PUT|/api/events/unregister/{eventId}/{jobId}| passing in UserId|
 
-# Events
+## Events
 
 |Type|Endpoint|Function|
 |----|--------|--------|
@@ -16,7 +18,7 @@
 |GET|/api/events/{id}|Returns all information for an event with volunteers obfuscated, if admin the usernames will be shown.|
 |PUT|/api/events/new|If successfully created event, return the event. Body of the request contains the event.|
 
-# Messages
+## Messages
 
 |Type|Endpoint|Function|
 |----|--------|--------|
@@ -29,11 +31,72 @@
 # Object Shapes
 
 ## Event
-|Type|Description (name:type)|
-|----|----|
-|Event|id: Number , name: String  , startTime: Date  , endTime: Date  , description: String  , jobs: jobs[];|
-|Volunteer Group |title: String  , startTime: Date  , endTime: Date  , volunteers?: Volunteer[]|
-|Volunteer|name: String  , email: String  , startTime: Date  , endTime: Date|
-|Permissions| admin:Boolean, employee:Boolean, volunteer:Boolean, developer:Boolean|
-|Register Form|Email:String, Name:String, password:String, phone #:Number | 
-|User|id:Number, name:String, email:String, phonenumber:String|
+```javascript
+{
+    id: number;
+    name: string;
+    startTime: Date;
+    endTime: Date;
+    description: string;
+    jobs: jobs[];
+}
+```
+
+## Job
+```javascript
+{
+    id: number;
+    name: String;
+    startTime: Date;
+    endTime: Date;
+    volunteer: Volunteer;
+}
+```
+
+## Volunteer
+```javascript
+{
+    id: number;
+    name: String;
+    email?: String;
+}
+```
+
+## User
+```javascript
+{
+    id: number;
+    name: String;
+    email: String;
+    phoneNumber: String;
+}
+```
+
+## Permissions
+```javascript
+{
+    admin: Boolean;
+    employee: Boolean;
+    volunteer: Boolean;
+    developer: Boolean;
+}
+```
+
+## Conversation
+```javascript
+{
+    id: number;
+    with: string;
+    numNew: number;
+    messages: Message[];
+}
+```
+
+## Message
+```javascript
+{
+    from: string;
+    message: string;
+    time: Date;
+}
+```
