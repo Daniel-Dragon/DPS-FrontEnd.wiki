@@ -16,7 +16,7 @@
 |----|--------|--------|
 |GET|/api/events|Returns all events as an array of Event objects|
 |GET|/api/events/{id}|Returns all information for an event with volunteers obfuscated, if admin the usernames will be shown.|
-|PUT|/api/events/new|If successfully created event, return the event. Body of the request contains the event.|
+|PUT|/api/events|If successfully created event, return the event. Body of the request contains the event.|
 
 ## Messages
 
