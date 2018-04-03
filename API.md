@@ -17,6 +17,7 @@
 |PUT|/api/events|If successfully created event, return the event. Body of the request contains the event.|
 |PUT|/api/events/{eventId}/{jobId}| passing in UserId|
 |PUT|/api/events/unregister/{eventId}/{jobId}| passing in UserId|
+|DELETE|/api/events|If event is removed successfully, return null.|
 
 ## Messages
 
@@ -27,6 +28,7 @@
 |PUT|/api/message/new/{convoID}|Body contains message. Put message in body into conversation specified.|
 |PUT|/api/message/read/{convoID}|Body contains 'numNew' which is how many new messages client knows about and is acknowledging. That number of messages should be marked as read on server.|
 |PUT|/api/message/new/convo|body contains object with 'with' property that contains email they want to start a conversation with. If successful, return a success response. If failed maybe we should return a reason?|
+
 
 
 # Object Shapes
