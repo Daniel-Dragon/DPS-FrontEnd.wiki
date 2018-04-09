@@ -36,7 +36,7 @@
 ## Event
 ```javascript
 {
-    id: number;
+    ID: number;
     name: string;
     startTime: Date;
     endTime: Date;
@@ -48,7 +48,7 @@
 ## Job
 ```javascript
 {
-    id: number;
+    ID: number;
     name: String;
     startTime: Date;
     endTime: Date;
@@ -59,7 +59,7 @@
 ## Volunteer
 ```javascript
 {
-    id: number;
+    ID: number;
     name: String;
     email?: String;
 }
@@ -68,7 +68,7 @@
 ## User
 ```javascript
 {
-    id: number;
+    ID: number;
     name: String;
     email: String;
     phoneNumber: String;
@@ -88,7 +88,7 @@
 ## Conversation
 ```javascript
 {
-    id: number;
+    ID: number;
     with: string;
     numNew: number;
     messages: Message[];
