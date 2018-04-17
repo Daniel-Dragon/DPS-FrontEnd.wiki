@@ -19,6 +19,7 @@
 |PUT|/api/events/{eventId}/{jobId}| passing in UserId|
 |PUT|/api/events/unregister/{eventId}/{jobId}| passing in UserId|
 |DELETE|/api/events/{eventId}|If event is removed successfully, return null.|
+|DELETE|/api/events/{eventId}/{jobId}|If job is removed successfully, return null.|
 
 ## Messages (DEPRECATED)
 
