@@ -21,15 +21,11 @@
 |DELETE|/api/events/{eventId}|If event is removed successfully, return null.|
 |DELETE|/api/events/{eventId}/{jobId}|If job is removed successfully, return null.|
 
-## Messages (DEPRECATED)
+## Messages
 
 |Type|Endpoint|Function|
 |----|--------|--------|
-|GET|/api/message/all|Get array of conversations. Get all conversations and 100 messages per conversation. This will be called once when you log in|
-|GET|/api/message|Get array of conversations. Get only unread messages from all conversations. We will integrate them client side.|
-|PUT|/api/message/new/{convoID}|Body contains message. Put message in body into conversation specified.|
-|PUT|/api/message/read/{convoID}|Body contains 'numNew' which is how many new messages client knows about and is acknowledging. That number of messages should be marked as read on server.|
-|PUT|/api/message/new/convo|body contains object with 'with' property that contains email they want to start a conversation with. If successful, return a success response. If failed maybe we should return a reason?|
+|PUT|/api/message/mail|Body contains{name, email, subject, body}. Send email to the admin email account with the message.|
 
 
 
